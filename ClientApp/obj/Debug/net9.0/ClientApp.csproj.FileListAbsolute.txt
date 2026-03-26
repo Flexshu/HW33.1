@@ -1,0 +1,15 @@
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ClientApp/bin/Debug/net9.0/ClientApp
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ClientApp/bin/Debug/net9.0/ClientApp.deps.json
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ClientApp/bin/Debug/net9.0/ClientApp.runtimeconfig.json
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ClientApp/bin/Debug/net9.0/ClientApp.dll
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ClientApp/bin/Debug/net9.0/ClientApp.pdb
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ClientApp/obj/Debug/net9.0/ClientApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ClientApp/obj/Debug/net9.0/ClientApp.AssemblyInfoInputs.cache
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ClientApp/obj/Debug/net9.0/ClientApp.AssemblyInfo.cs
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ClientApp/obj/Debug/net9.0/ClientApp.csproj.CoreCompileInputs.cache
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ClientApp/obj/Debug/net9.0/ClientApp.sourcelink.json
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ClientApp/obj/Debug/net9.0/ClientApp.dll
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ClientApp/obj/Debug/net9.0/refint/ClientApp.dll
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ClientApp/obj/Debug/net9.0/ClientApp.pdb
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ClientApp/obj/Debug/net9.0/ClientApp.genruntimeconfig.cache
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ClientApp/obj/Debug/net9.0/ref/ClientApp.dll

@@ -1,0 +1,15 @@
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ServerApp/bin/Debug/net9.0/ServerApp
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ServerApp/bin/Debug/net9.0/ServerApp.deps.json
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ServerApp/bin/Debug/net9.0/ServerApp.runtimeconfig.json
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ServerApp/bin/Debug/net9.0/ServerApp.dll
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ServerApp/bin/Debug/net9.0/ServerApp.pdb
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ServerApp/obj/Debug/net9.0/ServerApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ServerApp/obj/Debug/net9.0/ServerApp.AssemblyInfoInputs.cache
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ServerApp/obj/Debug/net9.0/ServerApp.AssemblyInfo.cs
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ServerApp/obj/Debug/net9.0/ServerApp.csproj.CoreCompileInputs.cache
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ServerApp/obj/Debug/net9.0/ServerApp.sourcelink.json
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ServerApp/obj/Debug/net9.0/ServerApp.dll
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ServerApp/obj/Debug/net9.0/refint/ServerApp.dll
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ServerApp/obj/Debug/net9.0/ServerApp.pdb
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ServerApp/obj/Debug/net9.0/ServerApp.genruntimeconfig.cache
+/Users/Yehor/Documents/Єгора/C#/HW33.1/ServerApp/obj/Debug/net9.0/ref/ServerApp.dll

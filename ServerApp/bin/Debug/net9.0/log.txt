@@ -1,0 +1,3 @@
+[2026-03-26 22:50:43] GET /products
+[2026-03-26 22:51:02] POST /products
+[2026-03-26 22:51:10] GET /products
